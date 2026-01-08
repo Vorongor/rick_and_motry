@@ -14,7 +14,7 @@ class Character(models.Model):
         GENDERLESS = "G", _("Genderless")
         UNKNOWN = "U", _("Unknown")
 
-    api_ad = models.IntegerField(unique=True)
+    api_id = models.IntegerField(unique=True)
     name = models.CharField(max_length=255)
     status = models.CharField(
         max_length=20,
